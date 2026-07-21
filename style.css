@@ -5,7 +5,13 @@ body{
     margin: 0px;
     min-width: 375px;
 }
-
+footer {
+    display: flex;
+    padding: 5px;
+    align-items: center;
+    justify-content: center;
+    background-color:hsl(216, 15%, 48%);
+}
 .contenido{
     display: flex;
     flex-direction: column;
